@@ -1,0 +1,8 @@
+#requirements.txt
+
+requests
+beautifulsoup4
+nltk
+pandas
+openpyxl
+textstat
